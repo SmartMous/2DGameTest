@@ -1,0 +1,5 @@
+{
+  "name": "2D测试",
+  "description": "一个2D平台游戏沙盒。上传你自己的精灵表（序列帧），配置动画，并在启用物理的环境中即时测试。",
+  "requestFramePermissions": []
+}
